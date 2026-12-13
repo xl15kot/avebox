@@ -1,0 +1,359 @@
+[gd_scene load_steps=46 format=2]
+
+[ext_resource path="res://shaders/grid_floor.shader" type="Shader" id=1]
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 1 )
+shader_param/base_color = Vector3( 0.2, 0.22, 0.25 )
+shader_param/line_color = Vector3( 0.48, 0.52, 0.58 )
+shader_param/accent_color = Vector3( 0.9, 0.62, 0.26 )
+shader_param/cells = 120.0
+shader_param/line_width = 0.011
+shader_param/roughness_value = 0.82
+shader_param/accent_step = 8.0
+
+[sub_resource type="PlaneMesh" id=2]
+size = Vector2( 280, 280 )
+
+[sub_resource type="BoxShape" id=3]
+extents = Vector3( 140, 0.5, 140 )
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.24, 0.27, 0.31, 1 )
+roughness = 0.86
+
+[sub_resource type="CubeMesh" id=5]
+size = Vector3( 280, 8, 1.2 )
+
+[sub_resource type="BoxShape" id=6]
+extents = Vector3( 140, 4, 0.6 )
+
+[sub_resource type="CubeMesh" id=7]
+size = Vector3( 280, 8, 1.2 )
+
+[sub_resource type="BoxShape" id=8]
+extents = Vector3( 140, 4, 0.6 )
+
+[sub_resource type="CubeMesh" id=9]
+size = Vector3( 1.2, 8, 280 )
+
+[sub_resource type="BoxShape" id=10]
+extents = Vector3( 0.6, 4, 140 )
+
+[sub_resource type="CubeMesh" id=11]
+size = Vector3( 1.2, 8, 280 )
+
+[sub_resource type="BoxShape" id=12]
+extents = Vector3( 0.6, 4, 140 )
+
+[sub_resource type="SpatialMaterial" id=13]
+albedo_color = Color( 0.44, 0.47, 0.52, 1 )
+metallic = 0.45
+roughness = 0.45
+
+[sub_resource type="CubeMesh" id=14]
+size = Vector3( 12, 0.5, 6 )
+
+[sub_resource type="BoxShape" id=15]
+extents = Vector3( 6, 0.25, 3 )
+
+[sub_resource type="CubeMesh" id=16]
+size = Vector3( 12, 0.5, 6 )
+
+[sub_resource type="BoxShape" id=17]
+extents = Vector3( 6, 0.25, 3 )
+
+[sub_resource type="CubeMesh" id=18]
+size = Vector3( 16, 2, 16 )
+
+[sub_resource type="BoxShape" id=19]
+extents = Vector3( 8, 1, 8 )
+
+[sub_resource type="CubeMesh" id=20]
+size = Vector3( 20, 3.2, 20 )
+
+[sub_resource type="BoxShape" id=21]
+extents = Vector3( 10, 1.6, 10 )
+
+[sub_resource type="SpatialMaterial" id=22]
+albedo_color = Color( 0.3, 0.72, 1, 1 )
+roughness = 0.4
+emission_enabled = true
+emission = Color( 0.3, 0.72, 1, 1 )
+emission_energy = 1.8
+emission_operator = 0
+emission_on_uv2 = false
+
+[sub_resource type="CubeMesh" id=23]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=24]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=25]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=26]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=27]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=28]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=29]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=30]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=31]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=32]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=33]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=34]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=35]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=36]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=37]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=38]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=39]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=40]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=41]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=42]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=43]
+size = Vector3( 6, 0.16, 0.16 )
+
+[sub_resource type="CubeMesh" id=44]
+size = Vector3( 6, 0.16, 0.16 )
+
+[node name="MapGeometry" type="Spatial"]
+
+[node name="SandboxGeometry" type="StaticBody" parent="."]
+collision_mask = 0
+
+[node name="@@113" type="MeshInstance" parent="SandboxGeometry"]
+material_override = SubResource( 1 )
+cast_shadow = 0
+mesh = SubResource( 2 )
+
+[node name="@@114" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0 )
+shape = SubResource( 3 )
+
+[node name="@@115" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -140 )
+material_override = SubResource( 4 )
+mesh = SubResource( 5 )
+
+[node name="@@116" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -140 )
+shape = SubResource( 6 )
+
+[node name="@@117" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 140 )
+material_override = SubResource( 4 )
+mesh = SubResource( 7 )
+
+[node name="@@118" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 140 )
+shape = SubResource( 8 )
+
+[node name="@@119" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -140, 4, 0 )
+material_override = SubResource( 4 )
+mesh = SubResource( 9 )
+
+[node name="@@120" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -140, 4, 0 )
+shape = SubResource( 10 )
+
+[node name="@@121" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 140, 4, 0 )
+material_override = SubResource( 4 )
+mesh = SubResource( 11 )
+
+[node name="@@122" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 140, 4, 0 )
+shape = SubResource( 12 )
+
+[node name="@@123" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 0.981627, 0.190809, 0, -0.190809, 0.981627, 0, 0, 0, 1, -22, 0.7, -14 )
+material_override = SubResource( 13 )
+mesh = SubResource( 14 )
+
+[node name="@@124" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 0.981627, 0.190809, 0, -0.190809, 0.981627, 0, 0, 0, 1, -22, 0.7, -14 )
+shape = SubResource( 15 )
+
+[node name="@@125" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 0.981627, -0.190809, 0, 0.190809, 0.981627, 0, 0, 0, 1, 22, 0.7, 14 )
+material_override = SubResource( 13 )
+mesh = SubResource( 16 )
+
+[node name="@@126" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 0.981627, -0.190809, 0, 0.190809, 0.981627, 0, 0, 0, 1, 22, 0.7, 14 )
+shape = SubResource( 17 )
+
+[node name="@@127" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -46 )
+material_override = SubResource( 13 )
+mesh = SubResource( 18 )
+
+[node name="@@128" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -46 )
+shape = SubResource( 19 )
+
+[node name="@@129" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 46 )
+material_override = SubResource( 13 )
+mesh = SubResource( 20 )
+
+[node name="@@130" type="CollisionShape" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 46 )
+shape = SubResource( 21 )
+
+[node name="@@131" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -100, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 23 )
+
+[node name="@@132" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -100, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 24 )
+
+[node name="@@133" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 25 )
+
+[node name="@@134" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 26 )
+
+[node name="@@135" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 27 )
+
+[node name="@@136" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 28 )
+
+[node name="@@137" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 29 )
+
+[node name="@@138" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 30 )
+
+[node name="@@139" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 31 )
+
+[node name="@@140" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 32 )
+
+[node name="@@141" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 33 )
+
+[node name="@@142" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 34 )
+
+[node name="@@143" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 35 )
+
+[node name="@@144" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 36 )
+
+[node name="@@145" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 37 )
+
+[node name="@@146" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 38 )
+
+[node name="@@147" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 39 )
+
+[node name="@@148" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 40 )
+
+[node name="@@149" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 41 )
+
+[node name="@@150" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 42 )
+
+[node name="@@151" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 100, 6.5, -139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 43 )
+
+[node name="@@152" type="MeshInstance" parent="SandboxGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 100, 6.5, 139.2 )
+material_override = SubResource( 22 )
+mesh = SubResource( 44 )
+
+[node name="@@153" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 10, -50 )
+light_color = Color( 0.45, 0.7, 1, 1 )
+light_specular = 0.4
+omni_range = 35.0
+
+[node name="@@154" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 50, 10, 50 )
+light_color = Color( 1, 0.55, 0.3, 1 )
+light_specular = 0.4
+omni_range = 35.0

@@ -1,0 +1,771 @@
+[gd_scene load_steps=100 format=2]
+
+[ext_resource path="res://shaders/grid_floor.shader" type="Shader" id=1]
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 1 )
+shader_param/base_color = Vector3( 0.2, 0.22, 0.25 )
+shader_param/line_color = Vector3( 0.48, 0.52, 0.58 )
+shader_param/accent_color = Vector3( 0.9, 0.62, 0.26 )
+shader_param/cells = 120.0
+shader_param/line_width = 0.011
+shader_param/roughness_value = 0.82
+shader_param/accent_step = 8.0
+
+[sub_resource type="PlaneMesh" id=2]
+size = Vector2( 112, 112 )
+
+[sub_resource type="BoxShape" id=3]
+extents = Vector3( 56, 0.5, 56 )
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.28, 0.3, 0.33, 1 )
+roughness = 0.88
+
+[sub_resource type="CubeMesh" id=5]
+size = Vector3( 112, 11, 1.4 )
+
+[sub_resource type="BoxShape" id=6]
+extents = Vector3( 56, 5.5, 0.7 )
+
+[sub_resource type="CubeMesh" id=7]
+size = Vector3( 112, 11, 1.4 )
+
+[sub_resource type="BoxShape" id=8]
+extents = Vector3( 56, 5.5, 0.7 )
+
+[sub_resource type="CubeMesh" id=9]
+size = Vector3( 1.4, 11, 112 )
+
+[sub_resource type="BoxShape" id=10]
+extents = Vector3( 0.7, 5.5, 56 )
+
+[sub_resource type="CubeMesh" id=11]
+size = Vector3( 1.4, 11, 112 )
+
+[sub_resource type="BoxShape" id=12]
+extents = Vector3( 0.7, 5.5, 56 )
+
+[sub_resource type="SpatialMaterial" id=13]
+albedo_color = Color( 0.46, 0.49, 0.54, 1 )
+metallic = 0.55
+roughness = 0.42
+
+[sub_resource type="CubeMesh" id=14]
+size = Vector3( 112, 0.3, 1.8 )
+
+[sub_resource type="BoxShape" id=15]
+extents = Vector3( 56, 0.15, 0.9 )
+
+[sub_resource type="CubeMesh" id=16]
+size = Vector3( 112, 0.3, 1.8 )
+
+[sub_resource type="BoxShape" id=17]
+extents = Vector3( 56, 0.15, 0.9 )
+
+[sub_resource type="CubeMesh" id=18]
+size = Vector3( 1.8, 0.3, 112 )
+
+[sub_resource type="BoxShape" id=19]
+extents = Vector3( 0.9, 0.15, 56 )
+
+[sub_resource type="CubeMesh" id=20]
+size = Vector3( 1.8, 0.3, 112 )
+
+[sub_resource type="BoxShape" id=21]
+extents = Vector3( 0.9, 0.15, 56 )
+
+[sub_resource type="CubeMesh" id=22]
+size = Vector3( 18, 1.2, 18 )
+
+[sub_resource type="BoxShape" id=23]
+extents = Vector3( 9, 0.6, 9 )
+
+[sub_resource type="CubeMesh" id=24]
+size = Vector3( 15, 0.12, 15 )
+
+[sub_resource type="BoxShape" id=25]
+extents = Vector3( 7.5, 0.06, 7.5 )
+
+[sub_resource type="CubeMesh" id=26]
+size = Vector3( 6, 0.48, 1.1 )
+
+[sub_resource type="BoxShape" id=27]
+extents = Vector3( 3, 0.24, 0.55 )
+
+[sub_resource type="CubeMesh" id=28]
+size = Vector3( 6, 0.48, 1.1 )
+
+[sub_resource type="BoxShape" id=29]
+extents = Vector3( 3, 0.24, 0.55 )
+
+[sub_resource type="CubeMesh" id=30]
+size = Vector3( 6, 0.96, 1.1 )
+
+[sub_resource type="BoxShape" id=31]
+extents = Vector3( 3, 0.48, 0.55 )
+
+[sub_resource type="CubeMesh" id=32]
+size = Vector3( 6, 0.96, 1.1 )
+
+[sub_resource type="BoxShape" id=33]
+extents = Vector3( 3, 0.48, 0.55 )
+
+[sub_resource type="CubeMesh" id=34]
+size = Vector3( 6, 1.44, 1.1 )
+
+[sub_resource type="BoxShape" id=35]
+extents = Vector3( 3, 0.72, 0.55 )
+
+[sub_resource type="CubeMesh" id=36]
+size = Vector3( 6, 1.44, 1.1 )
+
+[sub_resource type="BoxShape" id=37]
+extents = Vector3( 3, 0.72, 0.55 )
+
+[sub_resource type="CubeMesh" id=38]
+size = Vector3( 6, 1.92, 1.1 )
+
+[sub_resource type="BoxShape" id=39]
+extents = Vector3( 3, 0.96, 0.55 )
+
+[sub_resource type="CubeMesh" id=40]
+size = Vector3( 6, 1.92, 1.1 )
+
+[sub_resource type="BoxShape" id=41]
+extents = Vector3( 3, 0.96, 0.55 )
+
+[sub_resource type="CubeMesh" id=42]
+size = Vector3( 7, 3.2, 7 )
+
+[sub_resource type="BoxShape" id=43]
+extents = Vector3( 3.5, 1.6, 3.5 )
+
+[sub_resource type="CubeMesh" id=44]
+size = Vector3( 7, 3.2, 7 )
+
+[sub_resource type="BoxShape" id=45]
+extents = Vector3( 3.5, 1.6, 3.5 )
+
+[sub_resource type="CubeMesh" id=46]
+size = Vector3( 7, 3.2, 7 )
+
+[sub_resource type="BoxShape" id=47]
+extents = Vector3( 3.5, 1.6, 3.5 )
+
+[sub_resource type="CubeMesh" id=48]
+size = Vector3( 7, 3.2, 7 )
+
+[sub_resource type="BoxShape" id=49]
+extents = Vector3( 3.5, 1.6, 3.5 )
+
+[sub_resource type="CubeMesh" id=50]
+size = Vector3( 4, 2.2, 4 )
+
+[sub_resource type="BoxShape" id=51]
+extents = Vector3( 2, 1.1, 2 )
+
+[sub_resource type="CubeMesh" id=52]
+size = Vector3( 4, 2.2, 4 )
+
+[sub_resource type="BoxShape" id=53]
+extents = Vector3( 2, 1.1, 2 )
+
+[sub_resource type="CubeMesh" id=54]
+size = Vector3( 3, 1.6, 8 )
+
+[sub_resource type="BoxShape" id=55]
+extents = Vector3( 1.5, 0.8, 4 )
+
+[sub_resource type="CubeMesh" id=56]
+size = Vector3( 3, 1.6, 8 )
+
+[sub_resource type="BoxShape" id=57]
+extents = Vector3( 1.5, 0.8, 4 )
+
+[sub_resource type="SpatialMaterial" id=58]
+albedo_color = Color( 0.13, 0.14, 0.16, 1 )
+roughness = 0.75
+
+[sub_resource type="CubeMesh" id=59]
+size = Vector3( 2.4, 10, 2.4 )
+
+[sub_resource type="BoxShape" id=60]
+extents = Vector3( 1.2, 5, 1.2 )
+
+[sub_resource type="SpatialMaterial" id=61]
+albedo_color = Color( 0.43, 0.24, 0.14, 1 )
+roughness = 0.78
+
+[sub_resource type="CubeMesh" id=62]
+size = Vector3( 2.9, 0.35, 2.9 )
+
+[sub_resource type="BoxShape" id=63]
+extents = Vector3( 1.45, 0.175, 1.45 )
+
+[sub_resource type="CubeMesh" id=64]
+size = Vector3( 2.4, 10, 2.4 )
+
+[sub_resource type="BoxShape" id=65]
+extents = Vector3( 1.2, 5, 1.2 )
+
+[sub_resource type="CubeMesh" id=66]
+size = Vector3( 2.9, 0.35, 2.9 )
+
+[sub_resource type="BoxShape" id=67]
+extents = Vector3( 1.45, 0.175, 1.45 )
+
+[sub_resource type="CubeMesh" id=68]
+size = Vector3( 2.4, 10, 2.4 )
+
+[sub_resource type="BoxShape" id=69]
+extents = Vector3( 1.2, 5, 1.2 )
+
+[sub_resource type="CubeMesh" id=70]
+size = Vector3( 2.9, 0.35, 2.9 )
+
+[sub_resource type="BoxShape" id=71]
+extents = Vector3( 1.45, 0.175, 1.45 )
+
+[sub_resource type="CubeMesh" id=72]
+size = Vector3( 2.4, 10, 2.4 )
+
+[sub_resource type="BoxShape" id=73]
+extents = Vector3( 1.2, 5, 1.2 )
+
+[sub_resource type="CubeMesh" id=74]
+size = Vector3( 2.9, 0.35, 2.9 )
+
+[sub_resource type="BoxShape" id=75]
+extents = Vector3( 1.45, 0.175, 1.45 )
+
+[sub_resource type="CubeMesh" id=76]
+size = Vector3( 10, 0.4, 5 )
+
+[sub_resource type="BoxShape" id=77]
+extents = Vector3( 5, 0.2, 2.5 )
+
+[sub_resource type="CubeMesh" id=78]
+size = Vector3( 10, 0.4, 5 )
+
+[sub_resource type="BoxShape" id=79]
+extents = Vector3( 5, 0.2, 2.5 )
+
+[sub_resource type="SpatialMaterial" id=80]
+albedo_color = Color( 1, 0.62, 0.26, 1 )
+roughness = 0.4
+emission_enabled = true
+emission = Color( 1, 0.62, 0.26, 1 )
+emission_energy = 2.2
+emission_operator = 0
+emission_on_uv2 = false
+
+[sub_resource type="CubeMesh" id=81]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=82]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=83]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=84]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=85]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=86]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=87]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=88]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=89]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=90]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=91]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=92]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=93]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=94]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=95]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=96]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=97]
+size = Vector3( 4, 0.12, 0.12 )
+
+[sub_resource type="CubeMesh" id=98]
+size = Vector3( 4, 0.12, 0.12 )
+
+[node name="MapGeometry" type="Spatial"]
+
+[node name="ArenaGeometry" type="StaticBody" parent="."]
+collision_mask = 0
+
+[node name="@@17" type="MeshInstance" parent="ArenaGeometry"]
+material_override = SubResource( 1 )
+cast_shadow = 0
+mesh = SubResource( 2 )
+
+[node name="@@18" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0 )
+shape = SubResource( 3 )
+
+[node name="@@19" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, -56 )
+material_override = SubResource( 4 )
+mesh = SubResource( 5 )
+
+[node name="@@20" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, -56 )
+shape = SubResource( 6 )
+
+[node name="@@21" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, 56 )
+material_override = SubResource( 4 )
+mesh = SubResource( 7 )
+
+[node name="@@22" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.5, 56 )
+shape = SubResource( 8 )
+
+[node name="@@23" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -56, 5.5, 0 )
+material_override = SubResource( 4 )
+mesh = SubResource( 9 )
+
+[node name="@@24" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -56, 5.5, 0 )
+shape = SubResource( 10 )
+
+[node name="@@25" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 5.5, 0 )
+material_override = SubResource( 4 )
+mesh = SubResource( 11 )
+
+[node name="@@26" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 5.5, 0 )
+shape = SubResource( 12 )
+
+[node name="@@27" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.1, -56 )
+material_override = SubResource( 13 )
+mesh = SubResource( 14 )
+
+[node name="@@28" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.1, -56 )
+shape = SubResource( 15 )
+
+[node name="@@29" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.1, 56 )
+material_override = SubResource( 13 )
+mesh = SubResource( 16 )
+
+[node name="@@30" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.1, 56 )
+shape = SubResource( 17 )
+
+[node name="@@31" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -56, 11.1, 0 )
+material_override = SubResource( 13 )
+mesh = SubResource( 18 )
+
+[node name="@@32" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -56, 11.1, 0 )
+shape = SubResource( 19 )
+
+[node name="@@33" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 11.1, 0 )
+material_override = SubResource( 13 )
+mesh = SubResource( 20 )
+
+[node name="@@34" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 11.1, 0 )
+shape = SubResource( 21 )
+
+[node name="@@35" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0 )
+material_override = SubResource( 4 )
+mesh = SubResource( 22 )
+
+[node name="@@36" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0 )
+shape = SubResource( 23 )
+
+[node name="@@37" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.24, 0 )
+material_override = SubResource( 13 )
+mesh = SubResource( 24 )
+
+[node name="@@38" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.24, 0 )
+shape = SubResource( 25 )
+
+[node name="@@39" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 12.3 )
+material_override = SubResource( 4 )
+mesh = SubResource( 26 )
+
+[node name="@@40" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 12.3 )
+shape = SubResource( 27 )
+
+[node name="@@41" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -12.3 )
+material_override = SubResource( 4 )
+mesh = SubResource( 28 )
+
+[node name="@@42" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -12.3 )
+shape = SubResource( 29 )
+
+[node name="@@43" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 11.2 )
+material_override = SubResource( 4 )
+mesh = SubResource( 30 )
+
+[node name="@@44" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 11.2 )
+shape = SubResource( 31 )
+
+[node name="@@45" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, -11.2 )
+material_override = SubResource( 4 )
+mesh = SubResource( 32 )
+
+[node name="@@46" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, -11.2 )
+shape = SubResource( 33 )
+
+[node name="@@47" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 10.1 )
+material_override = SubResource( 4 )
+mesh = SubResource( 34 )
+
+[node name="@@48" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 10.1 )
+shape = SubResource( 35 )
+
+[node name="@@49" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -10.1 )
+material_override = SubResource( 4 )
+mesh = SubResource( 36 )
+
+[node name="@@50" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -10.1 )
+shape = SubResource( 37 )
+
+[node name="@@51" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, 9 )
+material_override = SubResource( 4 )
+mesh = SubResource( 38 )
+
+[node name="@@52" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, 9 )
+shape = SubResource( 39 )
+
+[node name="@@53" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, -9 )
+material_override = SubResource( 4 )
+mesh = SubResource( 40 )
+
+[node name="@@54" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, -9 )
+shape = SubResource( 41 )
+
+[node name="@@55" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 1.6, -32 )
+material_override = SubResource( 4 )
+mesh = SubResource( 42 )
+
+[node name="@@56" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 1.6, -32 )
+shape = SubResource( 43 )
+
+[node name="@@57" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 1.6, -32 )
+material_override = SubResource( 4 )
+mesh = SubResource( 44 )
+
+[node name="@@58" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 1.6, -32 )
+shape = SubResource( 45 )
+
+[node name="@@59" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 1.6, 32 )
+material_override = SubResource( 4 )
+mesh = SubResource( 46 )
+
+[node name="@@60" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 1.6, 32 )
+shape = SubResource( 47 )
+
+[node name="@@61" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 1.6, 32 )
+material_override = SubResource( 4 )
+mesh = SubResource( 48 )
+
+[node name="@@62" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 1.6, 32 )
+shape = SubResource( 49 )
+
+[node name="@@63" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1.1, 24 )
+material_override = SubResource( 4 )
+mesh = SubResource( 50 )
+
+[node name="@@64" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1.1, 24 )
+shape = SubResource( 51 )
+
+[node name="@@65" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1.1, -24 )
+material_override = SubResource( 4 )
+mesh = SubResource( 52 )
+
+[node name="@@66" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1.1, -24 )
+shape = SubResource( 53 )
+
+[node name="@@67" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0.8, -4 )
+material_override = SubResource( 4 )
+mesh = SubResource( 54 )
+
+[node name="@@68" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0.8, -4 )
+shape = SubResource( 55 )
+
+[node name="@@69" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0.8, 4 )
+material_override = SubResource( 4 )
+mesh = SubResource( 56 )
+
+[node name="@@70" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0.8, 4 )
+shape = SubResource( 57 )
+
+[node name="@@71" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 5, -44 )
+material_override = SubResource( 58 )
+mesh = SubResource( 59 )
+
+[node name="@@72" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 5, -44 )
+shape = SubResource( 60 )
+
+[node name="@@73" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 9.8, -44 )
+material_override = SubResource( 61 )
+mesh = SubResource( 62 )
+
+[node name="@@74" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 9.8, -44 )
+shape = SubResource( 63 )
+
+[node name="@@75" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 5, -44 )
+material_override = SubResource( 58 )
+mesh = SubResource( 64 )
+
+[node name="@@76" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 5, -44 )
+shape = SubResource( 65 )
+
+[node name="@@77" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 9.8, -44 )
+material_override = SubResource( 61 )
+mesh = SubResource( 66 )
+
+[node name="@@78" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 9.8, -44 )
+shape = SubResource( 67 )
+
+[node name="@@79" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 5, 44 )
+material_override = SubResource( 58 )
+mesh = SubResource( 68 )
+
+[node name="@@80" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 5, 44 )
+shape = SubResource( 69 )
+
+[node name="@@81" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 9.8, 44 )
+material_override = SubResource( 61 )
+mesh = SubResource( 70 )
+
+[node name="@@82" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 9.8, 44 )
+shape = SubResource( 71 )
+
+[node name="@@83" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 5, 44 )
+material_override = SubResource( 58 )
+mesh = SubResource( 72 )
+
+[node name="@@84" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 5, 44 )
+shape = SubResource( 73 )
+
+[node name="@@85" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 9.8, 44 )
+material_override = SubResource( 61 )
+mesh = SubResource( 74 )
+
+[node name="@@86" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 9.8, 44 )
+shape = SubResource( 75 )
+
+[node name="@@87" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 0.992546, 0.121869, 0, -0.121869, 0.992546, 0, 0, 0, 1, -14, 0.6, 0 )
+material_override = SubResource( 13 )
+mesh = SubResource( 76 )
+
+[node name="@@88" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 0.992546, 0.121869, 0, -0.121869, 0.992546, 0, 0, 0, 1, -14, 0.6, 0 )
+shape = SubResource( 77 )
+
+[node name="@@89" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 0.992546, -0.121869, 0, 0.121869, 0.992546, 0, 0, 0, 1, 14, 0.6, 0 )
+material_override = SubResource( 13 )
+mesh = SubResource( 78 )
+
+[node name="@@90" type="CollisionShape" parent="ArenaGeometry"]
+transform = Transform( 0.992546, -0.121869, 0, 0.121869, 0.992546, 0, 0, 0, 1, 14, 0.6, 0 )
+shape = SubResource( 79 )
+
+[node name="@@91" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 81 )
+
+[node name="@@92" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 82 )
+
+[node name="@@93" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -36, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 83 )
+
+[node name="@@94" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -36, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 84 )
+
+[node name="@@95" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 85 )
+
+[node name="@@96" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 86 )
+
+[node name="@@97" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 87 )
+
+[node name="@@98" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 88 )
+
+[node name="@@99" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 89 )
+
+[node name="@@100" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 90 )
+
+[node name="@@101" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 91 )
+
+[node name="@@102" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 92 )
+
+[node name="@@103" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 93 )
+
+[node name="@@104" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 94 )
+
+[node name="@@105" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 95 )
+
+[node name="@@106" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 96 )
+
+[node name="@@107" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 9.2, -55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 97 )
+
+[node name="@@108" type="MeshInstance" parent="ArenaGeometry"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 9.2, 55.1 )
+material_override = SubResource( 80 )
+mesh = SubResource( 98 )
+
+[node name="@@109" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 9, -30 )
+light_color = Color( 1, 0.68, 0.34, 1 )
+light_energy = 1.2
+light_specular = 0.4
+omni_range = 24.0
+
+[node name="@@110" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 9, -30 )
+light_color = Color( 1, 0.68, 0.34, 1 )
+light_energy = 1.2
+light_specular = 0.4
+omni_range = 24.0
+
+[node name="@@111" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 9, 30 )
+light_color = Color( 1, 0.68, 0.34, 1 )
+light_energy = 1.2
+light_specular = 0.4
+omni_range = 24.0
+
+[node name="@@112" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 9, 30 )
+light_color = Color( 1, 0.68, 0.34, 1 )
+light_energy = 1.2
+light_specular = 0.4
+omni_range = 24.0
